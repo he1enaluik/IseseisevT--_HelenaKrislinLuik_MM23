@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CatStuff — Kontakt</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="brand-container">
+        <a href="index.html" class="brand">
+          <img src="pildid/logo.png" alt="CatStuff" class="logo" />
+        </a>
+        <h1 class="brand-title">CatStuff</h1>
+      </div>
+
+      <div class="burger-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Avaleht</a></li>
+        <li><a href="kategooriad.html">Kategooriad</a></li>
+        <li><a href="teenused.html">Teenused</a></li>
+        <li><a href="kkk.html">KKK</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="meie-ettevottest.html">Meie Ettevõttest</a></li>
+        <li><a href="konto.html">Konto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Võta meiega ühendust</h2>
+      <form class="contact-form" action="#" method="post">
+        <label>
+          Nimi
+          <input type="text" name="name" placeholder="Sinu nimi" required>
+        </label>
+        <label>
+          E-post
+          <input type="email" name="email" placeholder="nimi@e-post.ee" required>
+        </label>
+        <label>
+          Teema
+          <select name="topic">
+            <option>Üldine päring</option>
+            <option>Tellimus</option>
+            <option>Tagastus</option>
+          </select>
+        </label>
+        <label>
+          Sõnum
+          <textarea name="message" placeholder="Kirjelda oma soovi"></textarea>
+        </label>
+        <div>
+          <button class="btn" type="submit">Saada</button>
+          <button class="btn outline" type="reset">Tühista</button>
+        </div>
+      </form>
+
+      <div class="store-info">
+        <h3>Meie kontakt</h3>
+        <p>📧 info@catstuff.ee</p>
+        <p>📞 +372 123 4567</p>
+        <p>📍 Tartu mnt 10, Tallinn</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>CatStuff</h4>
+        <p>Parimad tooted sinu kassile. Kvaliteetsed tooted heade hindadega.</p>
+      </div>
+      <div>
+        <h4>Menüü</h4>
+        <ul>
+          <li><a href="index.html">Avaleht</a></li>
+          <li><a href="kategooriad.html">Kategooriad</a></li>
+          <li><a href="teenused.html">Teenused</a></li>
+          <li><a href="kkk.html">KKK</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="meie-ettevottest.html">Meie Ettevõttest</a></li>
+          <li><a href="konto.html">Konto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p>📧 info@catstuff.ee</p>
+        <p>📞 +372 123 4567</p>
+        <p>📍 Tartu mnt 10, Tallinn</p>
+      </div>
+    </div>
+    <p class="copy">© 2024 CatStuff. Kõik õigused kaitstud.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
